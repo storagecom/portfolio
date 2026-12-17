@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{--ink:#17214d;--paper:#f7f9ff;--blue:#2443c7;--sun:#ffc43d}
+body{margin:0;font:1.05rem/1.65 Verdana,Geneva,sans-serif;color:var(--ink);background:var(--paper);min-height:100vh;display:flex;flex-direction:column}
+header,main,footer{width:min(100% - 2rem,960px);margin-inline:auto}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.25rem}
+main{flex:1;padding-block:2rem}
+footer{border-top:2px solid var(--ink);font-size:.9rem}
+a{color:var(--blue);text-underline-offset:4px;margin-right:1rem}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,.brand{font-family:"Trebuchet MS",Verdana,sans-serif;line-height:1.15}
+h1{font-size:clamp(2rem,6vw,3.75rem);margin:0 0 1rem;max-width:18ch}
+p{max-width:65ch}
+.brand{font-size:1.5rem;font-weight:700;color:var(--ink);text-decoration:none}
+nav a{margin:0 0 0 1rem;color:var(--ink);text-decoration:none;padding-block:.25rem;border-bottom:4px solid transparent}
+nav a:first-child{margin-left:0}
+nav a[aria-current]{border-color:var(--sun)}
+.hero{padding-block:3rem;border-bottom:12px solid var(--sun)}
+.button{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:6px;padding:.75rem 1.25rem;font:inherit;text-decoration:none;cursor:pointer}
+.project{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.5rem;padding-block:2rem;border-top:2px solid var(--ink)}
+.project h2{margin-top:0}
+img{max-width:100%;height:auto;display:block}
+.tech{font-size:.9rem}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
+.skills li{border:2px solid var(--ink);border-radius:6px;padding:.25rem .75rem}
+form{display:grid;gap:.5rem;max-width:32rem}
+input,textarea{font:inherit;padding:.65rem;border:2px solid var(--ink);border-radius:6px;width:100%}
+form .button{justify-self:start}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
